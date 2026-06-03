@@ -1,0 +1,79 @@
+---
+interface Employee {
+  name: string;
+  team: string;
+  avatar: string;
+  linkedinUrl: string;
+  count: number;
+}
+interface Props {
+  top: Employee[];
+}
+const { top } = Astro.props;
+// Reorder so 2nd / 1st / 3rd display left-to-right
+const order = [top[1], top[0], top[2]].filter(Boolean);
+const heights = { 0: 140, 1: 180, 2: 110 }; // position in `order` -> height
+const ranks   = { 0: 2,   1: 1,   2: 3   };
+const medals  = { 1: '🥇', 2: '🥈', 3: '🥉' };
+---
+<section class="podium">
+  {order.map((e, i) => (
+    <div class={`spot rank-${ranks[i as 0|1|2]}`}>
+      <a href={e.linkedinUrl} target="_blank" rel="noopener">
+        <img src={e.avatar} alt={e.name} />
+      </a>
+      <div class="name">{e.name}</div>
+      <div class="team">{e.team}</div>
+      <div class="block" style={`height:${heights[i as 0|1|2]}px`}>
+        <div class="medal">{medals[ranks[i as 0|1|2] as 1|2|3]}</div>
+        <div class="rank-num">{ranks[i as 0|1|2]}</div>
+        <div class="count">{e.count} <span>reposts</span></div>
+      </div>
+    </div>
+  ))}
+</section>
+
+<style>
+  .podium {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    align-items: end;
+    margin: 40px 0 56px;
+  }
+  .spot {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .spot img {
+    width: 72px;
+    height: 72px;
+    border-radius: 50%;
+    border: 3px solid var(--ph-black);
+    background: var(--ph-white);
+    object-fit: cover;
+  }
+  .rank-1 img { width: 88px; height: 88px; border-color: var(--ph-orange); }
+  .name { margin-top: 10px; font-weight: 500; font-size: 15px; }
+  .team { font-size: 13px; color: var(--ph-muted); margin-bottom: 12px; }
+  .block {
+    width: 100%;
+    border: 2px solid var(--ph-black);
+    border-radius: 10px 10px 0 0;
+    padding: 14px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+  }
+  .rank-1 .block { background: var(--ph-orange); color: var(--ph-white); }
+  .rank-2 .block { background: var(--ph-yellow); }
+  .rank-3 .block { background: var(--ph-cream); }
+  .medal { font-size: 24px; }
+  .rank-num { font-size: 28px; font-weight: 500; line-height: 1; }
+  .count { font-size: 14px; font-weight: 500; }
+  .count span { font-weight: 400; opacity: 0.8; }
+</style>

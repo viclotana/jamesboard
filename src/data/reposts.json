@@ -1,0 +1,264 @@
+{
+  "lastUpdated": "2026-05-28",
+  "scrapeWindow": "Last 90 days, PostHog company posts from LinkedIn (reposters modal scrape)",
+  "employees": [
+    {
+      "name": "Mark “Doobles” Deubel",
+      "handle": "markdeubel",
+      "team": "PostHog · Talent",
+      "avatar": "/avatars/markdeubel.jpg",
+      "linkedinUrl": "https://www.linkedin.com/in/markdeubel",
+      "reposts": [
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7463605937279385600/",
+          "date": "2026-05-23",
+          "topic": "We have a million products"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7463265323677335563/",
+          "date": "2026-05-22",
+          "topic": "What I've learned about being a good co-founder"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7457830125292826624/",
+          "date": "2026-05-08",
+          "topic": "We're building PostHog Code"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7458167790085029888/",
+          "date": "2026-05-08",
+          "topic": "PostHog Code real life use case"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7432434190555594752/",
+          "date": "2026-03-15",
+          "topic": "PostHog post (3mo)"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7427773608636358656/",
+          "date": "2026-03-02",
+          "topic": "PostHog post (3mo)"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7425221982285254656/",
+          "date": "2026-02-27",
+          "topic": "PostHog post (3mo)"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7422682911713255424/",
+          "date": "2026-02-22",
+          "topic": "PostHog post (3mo)"
+        }
+      ]
+    },
+    {
+      "name": "James Hawkins",
+      "handle": "j-hawkins",
+      "team": "PostHog · Founder · Co-CEO",
+      "avatar": "/avatars/j-hawkins.jpg",
+      "linkedinUrl": "https://www.linkedin.com/in/j-hawkins",
+      "reposts": [
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7462517195143573505/",
+          "date": "2026-05-21",
+          "topic": "The bad news: wrong spot"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7455622962759626752/",
+          "date": "2026-05-09",
+          "topic": "Making Claude Cowork actually useful"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7458542491739262976/",
+          "date": "2026-05-09",
+          "topic": "Ticket 21337"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7427437432163328000/",
+          "date": "2026-03-01",
+          "topic": "PostHog post (3mo)"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7425221982285254656/",
+          "date": "2026-02-27",
+          "topic": "PostHog post (3mo)"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7422338423308484609/",
+          "date": "2026-02-21",
+          "topic": "PostHog post (3mo)"
+        }
+      ]
+    },
+    {
+      "name": "Sara Miteva",
+      "handle": "sara-miteva",
+      "team": "PostHog · Product Marketing",
+      "avatar": "/avatars/sara-miteva.jpg",
+      "linkedinUrl": "https://www.linkedin.com/in/sara-miteva",
+      "reposts": [
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7463605937279385600/",
+          "date": "2026-05-23",
+          "topic": "We have a million products"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7457466792945455104/",
+          "date": "2026-05-07",
+          "topic": "Introducing PostHog Code"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7430312486442205184/",
+          "date": "2026-03-08",
+          "topic": "PostHog post (3mo)"
+        }
+      ]
+    },
+    {
+      "name": "Andy Vandervell",
+      "handle": "andyvandervell",
+      "team": "PostHog · Content",
+      "avatar": "/avatars/andyvandervell.jpg",
+      "linkedinUrl": "https://www.linkedin.com/in/andyvandervell",
+      "reposts": [
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7463265323677335563/",
+          "date": "2026-05-22",
+          "topic": "What I've learned about being a good co-founder"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7427773608636358656/",
+          "date": "2026-03-02",
+          "topic": "PostHog post (3mo)"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7422682911713255424/",
+          "date": "2026-02-22",
+          "topic": "PostHog post (3mo)"
+        }
+      ]
+    },
+    {
+      "name": "Patricio Tarantino",
+      "handle": "ptarantino",
+      "team": "PostHog · Engineering",
+      "avatar": "/avatars/ptarantino.jpg",
+      "linkedinUrl": "https://www.linkedin.com/in/ptarantino",
+      "reposts": [
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7442980893486526464/",
+          "date": "2026-04-10",
+          "topic": "PostHog post (2mo)"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7430312486442205184/",
+          "date": "2026-03-08",
+          "topic": "PostHog post (3mo)"
+        }
+      ]
+    },
+    {
+      "name": "Jina Yoon",
+      "handle": "jinayoon963",
+      "team": "PostHog · Content · Writer",
+      "avatar": "/avatars/jinayoon963.jpg",
+      "linkedinUrl": "https://www.linkedin.com/in/jinayoon963",
+      "reposts": [
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7425603040792997889/",
+          "date": "2026-02-28",
+          "topic": "PostHog post (3mo)"
+        },
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7422682911713255424/",
+          "date": "2026-02-22",
+          "topic": "PostHog post (3mo)"
+        }
+      ]
+    },
+    {
+      "name": "Cleo Lant",
+      "handle": "cleolant",
+      "team": "PostHog · Product Marketing",
+      "avatar": "/avatars/cleolant.jpg",
+      "linkedinUrl": "https://www.linkedin.com/in/cleolant",
+      "reposts": [
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7464676761461616640/",
+          "date": "2026-05-26",
+          "topic": "The bugs were missed"
+        }
+      ]
+    },
+    {
+      "name": "Lottie Coxon",
+      "handle": "lottiecoxon",
+      "team": "PostHog · Design",
+      "avatar": "/avatars/lottiecoxon.jpg",
+      "linkedinUrl": "https://www.linkedin.com/in/lottiecoxon",
+      "reposts": [
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7457466792945455104/",
+          "date": "2026-05-07",
+          "topic": "Introducing PostHog Code"
+        }
+      ]
+    },
+    {
+      "name": "Adam Bowker",
+      "handle": "adam-bowker",
+      "team": "PostHog · Engineering",
+      "avatar": "/avatars/adam-bowker.jpg",
+      "linkedinUrl": "https://www.linkedin.com/in/adam-bowker",
+      "reposts": [
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7458167790085029888/",
+          "date": "2026-05-08",
+          "topic": "PostHog Code real life use case"
+        }
+      ]
+    },
+    {
+      "name": "Ian Vanagas",
+      "handle": "ianvanagas",
+      "team": "PostHog · Content · Editorial Lead",
+      "avatar": "/avatars/ianvanagas.jpg",
+      "linkedinUrl": "https://www.linkedin.com/in/ianvanagas",
+      "reposts": [
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7422338423308484609/",
+          "date": "2026-02-21",
+          "topic": "PostHog post (3mo)"
+        }
+      ]
+    },
+    {
+      "name": "Tim Glaser",
+      "handle": "timgl",
+      "team": "PostHog · Founder · Engineering",
+      "avatar": "/avatars/timgl.jpg",
+      "linkedinUrl": "https://www.linkedin.com/in/timgl",
+      "reposts": [
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7445040497825472512/",
+          "date": "2026-04-20",
+          "topic": "PostHog post (1mo)"
+        }
+      ]
+    },
+    {
+      "name": "James Greenhill",
+      "handle": "fuziontech",
+      "team": "PostHog · Founder · Engineering",
+      "avatar": "/avatars/fuziontech.jpg",
+      "linkedinUrl": "https://www.linkedin.com/in/fuziontech",
+      "reposts": [
+        {
+          "postUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7425603040792997889/",
+          "date": "2026-02-28",
+          "topic": "PostHog post (3mo)"
+        }
+      ]
+    }
+  ]
+}
